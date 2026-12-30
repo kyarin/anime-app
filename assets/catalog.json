@@ -1,0 +1,3454 @@
+[
+  {
+    "id": 16498,
+    "title": "Attack on Titan",
+    "poster": "bx16498-buvcRTBx4NSm.jpg",
+    "banner": null,
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "summary": "Inside the last walled cities, Eren, Mikasa and Armin dream of seeing the world beyond the gates. A breach sends them into the military, where every expedition raises new questions about the Titans and the history they were taught.",
+    "trend_rank": 1,
+    "published": true,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "aired_on": "2013-04-07",
+        "title": "To You, in 2000 Years - The Fall of Shiganshina (1)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242650.jpg"
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "aired_on": "2013-04-14",
+        "title": "That Day - The Fall of Shiganshina (2)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242651.jpg"
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "aired_on": "2013-04-21",
+        "title": "A Dim Light Amid Despair - Humanity's Comeback (1)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242652.jpg"
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "aired_on": "2013-04-28",
+        "title": "The Night of the Closing Ceremony - Humanity's Comeback (2)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1357583.jpg"
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "aired_on": "2013-05-05",
+        "title": "First Battle - The Struggle for Trost (1)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1357587.jpg"
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "aired_on": "2013-05-12",
+        "title": "The World the Girl Saw - The Struggle for Trost (2)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242630.jpg"
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "aired_on": "2013-05-19",
+        "title": "Small Blade - The Struggle for Trost (3)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242629.jpg"
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "aired_on": "2013-05-26",
+        "title": "I Can Hear His Heartbeat - The Struggle for Trost (4)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242631.jpg"
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "aired_on": "2013-06-02",
+        "title": "Whereabouts of His Left Arm - The Struggle for Trost (5)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242632.jpg"
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "aired_on": "2013-06-09",
+        "title": "Response - The Struggle for Trost (6)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242633.jpg"
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "aired_on": "2013-06-16",
+        "title": "Idol - The Struggle for Trost (7)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1357835.jpg"
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "aired_on": "2013-06-23",
+        "title": "Wound - The Struggle for Trost (8)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1357836.jpg"
+      },
+      {
+        "season": 1,
+        "number": 13,
+        "aired_on": "2013-06-30",
+        "title": "Primal Desire - The Struggle for Trost (9)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242637.jpg"
+      },
+      {
+        "season": 1,
+        "number": 14,
+        "aired_on": "2013-07-14",
+        "title": "Can't Look Into His Eyes - Eve of the Counterattack (1)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242636.jpg"
+      },
+      {
+        "season": 1,
+        "number": 15,
+        "aired_on": "2013-07-21",
+        "title": "Special Operations Squad - Eve of the Counterattack (2)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242639.jpg"
+      },
+      {
+        "season": 1,
+        "number": 16,
+        "aired_on": "2013-07-28",
+        "title": "What Needs to Be Done Now - Eve of the Counterattack (3)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242638.jpg"
+      },
+      {
+        "season": 1,
+        "number": 17,
+        "aired_on": "2013-08-04",
+        "title": "Female Titan - The 57th Exterior Scouting Mission (1)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1357858.jpg"
+      },
+      {
+        "season": 1,
+        "number": 18,
+        "aired_on": "2013-08-11",
+        "title": "Forest of Giant Trees - The 57th Exterior Scouting Mission (2)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242640.jpg"
+      },
+      {
+        "season": 1,
+        "number": 19,
+        "aired_on": "2013-08-18",
+        "title": "Bite - The 57th Exterior Scouting Mission (3)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242642.jpg"
+      },
+      {
+        "season": 1,
+        "number": 20,
+        "aired_on": "2013-08-25",
+        "title": "Erwin Smith - The 57th Exterior Scouting Mission (4)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242643.jpg"
+      },
+      {
+        "season": 1,
+        "number": 21,
+        "aired_on": "2013-09-01",
+        "title": "Crushing Blow - The 57th Exterior Scouting Mission (5)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1357929.jpg"
+      },
+      {
+        "season": 1,
+        "number": 22,
+        "aired_on": "2013-09-08",
+        "title": "The Defeated - The 57th Exterior Scouting Mission (6)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242646.jpg"
+      },
+      {
+        "season": 1,
+        "number": 23,
+        "aired_on": "2013-09-15",
+        "title": "Smile - Assault on Stohess (1)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242645.jpg"
+      },
+      {
+        "season": 1,
+        "number": 24,
+        "aired_on": "2013-09-22",
+        "title": "Mercy - Assault on Stohess (2)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242647.jpg"
+      },
+      {
+        "season": 1,
+        "number": 25,
+        "aired_on": "2013-09-29",
+        "title": "Wall: Raid on Stohess District (3)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/97/242648.jpg"
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "aired_on": "2017-04-01",
+        "title": "Beast Titan",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/104/262363.jpg"
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "aired_on": "2017-04-08",
+        "title": "I'm Home",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1358468.jpg"
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "aired_on": "2017-04-15",
+        "title": "Southwestward",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1358469.jpg"
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "aired_on": "2017-04-22",
+        "title": "Soldier",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/108/270511.jpg"
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "aired_on": "2017-04-29",
+        "title": "Historia",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1358479.jpg"
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "aired_on": "2017-05-06",
+        "title": "Warrior",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1358485.jpg"
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "aired_on": "2017-05-13",
+        "title": "Close Combat",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/111/279026.jpg"
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "aired_on": "2017-05-20",
+        "title": "The Hunters",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1358533.jpg"
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "aired_on": "2017-05-27",
+        "title": "Opening",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/114/285044.jpg"
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "aired_on": "2017-06-03",
+        "title": "Children",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/115/287691.jpg"
+      },
+      {
+        "season": 2,
+        "number": 11,
+        "aired_on": "2017-06-10",
+        "title": "Charge",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1358590.jpg"
+      },
+      {
+        "season": 2,
+        "number": 12,
+        "aired_on": "2017-06-17",
+        "title": "Scream",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/117/292535.jpg"
+      },
+      {
+        "season": 3,
+        "number": 1,
+        "aired_on": "2018-07-22",
+        "title": "Smoke Signal",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1358633.jpg"
+      },
+      {
+        "season": 3,
+        "number": 2,
+        "aired_on": "2018-07-29",
+        "title": "Pain",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1358853.jpg"
+      },
+      {
+        "season": 3,
+        "number": 3,
+        "aired_on": "2018-08-05",
+        "title": "Old Story",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/163/408893.jpg"
+      },
+      {
+        "season": 3,
+        "number": 4,
+        "aired_on": "2018-08-12",
+        "title": "Trust",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1359137.jpg"
+      },
+      {
+        "season": 3,
+        "number": 5,
+        "aired_on": "2018-08-19",
+        "title": "Reply",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1359147.jpg"
+      },
+      {
+        "season": 3,
+        "number": 6,
+        "aired_on": "2018-08-26",
+        "title": "Sin",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1359155.jpg"
+      },
+      {
+        "season": 3,
+        "number": 7,
+        "aired_on": "2018-09-02",
+        "title": "Wish",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1359434.jpg"
+      },
+      {
+        "season": 3,
+        "number": 8,
+        "aired_on": "2018-09-09",
+        "title": "Outside the Walls of Orvud District",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1359469.jpg"
+      },
+      {
+        "season": 3,
+        "number": 9,
+        "aired_on": "2018-09-16",
+        "title": "Ruler of the Walls",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1359551.jpg"
+      },
+      {
+        "season": 3,
+        "number": 10,
+        "aired_on": "2018-09-23",
+        "title": "Friends",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/168/422153.jpg"
+      },
+      {
+        "season": 3,
+        "number": 11,
+        "aired_on": "2018-10-07",
+        "title": "Bystander",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/170/426289.jpg"
+      },
+      {
+        "season": 3,
+        "number": 12,
+        "aired_on": "2018-10-14",
+        "title": "Night of the Battle to Retake the Wall",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1359579.jpg"
+      },
+      {
+        "season": 3,
+        "number": 13,
+        "aired_on": "2019-04-28",
+        "title": "The Town Where Everything Began",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/194/485080.jpg"
+      },
+      {
+        "season": 3,
+        "number": 14,
+        "aired_on": "2019-05-05",
+        "title": "Thunder Spears",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/195/487967.jpg"
+      },
+      {
+        "season": 3,
+        "number": 15,
+        "aired_on": "2019-05-12",
+        "title": "Descent",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/403/1008842.jpg"
+      },
+      {
+        "season": 3,
+        "number": 16,
+        "aired_on": "2019-05-19",
+        "title": "Perfect Game",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/198/495209.jpg"
+      },
+      {
+        "season": 3,
+        "number": 17,
+        "aired_on": "2019-05-26",
+        "title": "Hero",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1359834.jpg"
+      },
+      {
+        "season": 3,
+        "number": 18,
+        "aired_on": "2019-06-02",
+        "title": "Midnight Sun",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1359837.jpg"
+      },
+      {
+        "season": 3,
+        "number": 19,
+        "aired_on": "2019-06-09",
+        "title": "The Basement",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/543/1359840.jpg"
+      },
+      {
+        "season": 3,
+        "number": 20,
+        "aired_on": "2019-06-16",
+        "title": "That Day",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/202/505550.jpg"
+      },
+      {
+        "season": 3,
+        "number": 21,
+        "aired_on": "2019-06-23",
+        "title": "The Attack Titan",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/544/1360214.jpg"
+      },
+      {
+        "season": 3,
+        "number": 22,
+        "aired_on": "2019-06-30",
+        "title": "Beyond the Wall",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/544/1360277.jpg"
+      },
+      {
+        "season": 4,
+        "number": 1,
+        "aired_on": "2020-12-06",
+        "title": "Other Side of the Sea",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/544/1361703.jpg"
+      },
+      {
+        "season": 4,
+        "number": 2,
+        "aired_on": "2020-12-13",
+        "title": "Midnight Train",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/289/722719.jpg"
+      },
+      {
+        "season": 4,
+        "number": 3,
+        "aired_on": "2020-12-20",
+        "title": "The Door of Hope",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/290/725698.jpg"
+      },
+      {
+        "season": 4,
+        "number": 4,
+        "aired_on": "2020-12-27",
+        "title": "From One Hand to Another",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/544/1361705.jpg"
+      },
+      {
+        "season": 4,
+        "number": 5,
+        "aired_on": "2021-01-10",
+        "title": "Declaration of War",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/544/1361712.jpg"
+      },
+      {
+        "season": 4,
+        "number": 6,
+        "aired_on": "2021-01-17",
+        "title": "The War Hammer Titan",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/544/1361715.jpg"
+      },
+      {
+        "season": 4,
+        "number": 7,
+        "aired_on": "2021-01-24",
+        "title": "Assault",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/294/735595.jpg"
+      },
+      {
+        "season": 4,
+        "number": 8,
+        "aired_on": "2021-01-31",
+        "title": "Assassin's Bullet",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/295/737993.jpg"
+      },
+      {
+        "season": 4,
+        "number": 9,
+        "aired_on": "2021-02-07",
+        "title": "Brave Volunteers",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/295/739942.jpg"
+      },
+      {
+        "season": 4,
+        "number": 10,
+        "aired_on": "2021-02-14",
+        "title": "A Sound Argument",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/296/742218.jpg"
+      },
+      {
+        "season": 4,
+        "number": 11,
+        "aired_on": "2021-02-21",
+        "title": "Impostors",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/298/745543.jpg"
+      },
+      {
+        "season": 4,
+        "number": 12,
+        "aired_on": "2021-02-28",
+        "title": "Guides",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/298/746022.jpg"
+      },
+      {
+        "season": 4,
+        "number": 13,
+        "aired_on": "2021-03-07",
+        "title": "Children of the Forest",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/299/748152.jpg"
+      },
+      {
+        "season": 4,
+        "number": 14,
+        "aired_on": "2021-03-21",
+        "title": "Violence",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/300/751604.jpg"
+      },
+      {
+        "season": 4,
+        "number": 15,
+        "aired_on": "2021-03-21",
+        "title": "Sole Salvation",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/300/751605.jpg"
+      },
+      {
+        "season": 4,
+        "number": 16,
+        "aired_on": "2021-03-28",
+        "title": "Heaven and Earth",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/544/1361814.jpg"
+      },
+      {
+        "season": 4,
+        "number": 17,
+        "aired_on": "2022-01-09",
+        "title": "Judgement",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/544/1361819.jpg"
+      },
+      {
+        "season": 4,
+        "number": 18,
+        "aired_on": "2022-01-16",
+        "title": "Sneak Attack",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/544/1361831.jpg"
+      },
+      {
+        "season": 4,
+        "number": 19,
+        "aired_on": "2022-01-23",
+        "title": "Two Brothers",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/544/1361835.jpg"
+      },
+      {
+        "season": 4,
+        "number": 20,
+        "aired_on": "2022-01-30",
+        "title": "Memories of the Future",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/544/1361837.jpg"
+      },
+      {
+        "season": 4,
+        "number": 21,
+        "aired_on": "2022-02-06",
+        "title": "From You, 2,000 Years Ago",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/544/1361841.jpg"
+      },
+      {
+        "season": 4,
+        "number": 22,
+        "aired_on": "2022-02-13",
+        "title": "Thaw",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/545/1362589.jpg"
+      },
+      {
+        "season": 4,
+        "number": 23,
+        "aired_on": "2022-02-20",
+        "title": "Sunset",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/545/1362594.jpg"
+      },
+      {
+        "season": 4,
+        "number": 24,
+        "aired_on": "2022-02-27",
+        "title": "Pride",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/545/1362598.jpg"
+      },
+      {
+        "season": 4,
+        "number": 25,
+        "aired_on": "2022-03-06",
+        "title": "Night of the End",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/545/1362603.jpg"
+      },
+      {
+        "season": 4,
+        "number": 26,
+        "aired_on": "2022-03-13",
+        "title": "Traitor",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/545/1362641.jpg"
+      },
+      {
+        "season": 4,
+        "number": 27,
+        "aired_on": "2022-03-20",
+        "title": "Retrospective",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/545/1362642.jpg"
+      },
+      {
+        "season": 4,
+        "number": 28,
+        "aired_on": "2022-04-03",
+        "title": "The Dawn of Humanity",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/545/1362650.jpg"
+      },
+      {
+        "season": 4,
+        "number": 29,
+        "aired_on": "2023-03-04",
+        "title": "Attack on Titan: The Final Chapters (Part One)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/450/1125777.jpg"
+      },
+      {
+        "season": 4,
+        "number": 30,
+        "aired_on": "2023-11-05",
+        "title": "Attack on Titan: The Final Chapters (Part Two)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/485/1213317.jpg"
+      }
+    ],
+    "premiered": "2013-04-07",
+    "status": "Ended",
+    "score": 85,
+    "studios": [
+      "WIT STUDIO",
+      "MAPPA"
+    ],
+    "related": [
+      {
+        "title": "Attack on Titan OVA",
+        "kind": "OVA",
+        "year": 2013,
+        "id": 18397
+      },
+      {
+        "title": "Attack on Titan Picture Drama",
+        "kind": "SPECIAL",
+        "year": 2013,
+        "id": 19391
+      },
+      {
+        "title": "Attack on Titan Part I: Crimson Bow and Arrow",
+        "kind": "MOVIE",
+        "year": 2014,
+        "id": 20691
+      },
+      {
+        "title": "Attack on Titan: No Regrets",
+        "kind": "OVA",
+        "year": 2014,
+        "id": 20811
+      },
+      {
+        "title": "Attack on Titan Part II: Wings of Freedom",
+        "kind": "MOVIE",
+        "year": 2015,
+        "id": 20692
+      },
+      {
+        "title": "Attack on Titan: Lost Girls",
+        "kind": "OVA",
+        "year": 2017,
+        "id": 99634
+      },
+      {
+        "title": "Attack on Titan: The Roar of Awakening",
+        "kind": "MOVIE",
+        "year": 2018,
+        "id": 100465
+      },
+      {
+        "title": "Attack on Titan ~Chronicle~",
+        "kind": "MOVIE",
+        "year": 2020,
+        "id": 119113
+      },
+      {
+        "title": "Attack On Titan: The Final Season Specials",
+        "kind": "SPECIAL",
+        "year": 2021,
+        "id": 139754
+      },
+      {
+        "title": "Attack on Titan: THE LAST ATTACK",
+        "kind": "MOVIE",
+        "year": 2024
+      }
+    ],
+    "tvmaze_id": 919
+  },
+  {
+    "id": 161645,
+    "title": "The Apothecary Diaries",
+    "poster": "bx161645-QLbzHXiYRgV2.jpg",
+    "banner": null,
+    "genres": [
+      "Mystery",
+      "Drama"
+    ],
+    "summary": "An apothecary’s daughter is sold into service at the imperial court. When a mysterious illness strikes the royal children, Maomao’s knowledge of poisons catches the eye of Jinshi, a court official with more cases for her to solve.",
+    "trend_rank": 2,
+    "published": true,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "aired_on": "2023-10-21",
+        "title": "Maomao",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264539.jpg"
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "aired_on": "2023-10-21",
+        "title": "Chilly Apothecary",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264541.jpg"
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "aired_on": "2023-10-21",
+        "title": "The Unsettling Matter of the Spirit",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264542.jpg"
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "aired_on": "2023-10-28",
+        "title": "The Threat",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264543.jpg"
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "aired_on": "2023-11-04",
+        "title": "Covert Operations",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/557/1394685.jpg"
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "aired_on": "2023-11-11",
+        "title": "The Garden Party",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264550.jpg"
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "aired_on": "2023-11-18",
+        "title": "Homecoming",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264552.jpg"
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "aired_on": "2023-11-25",
+        "title": "Wheat Stalks",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264553.jpg"
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "aired_on": "2023-12-02",
+        "title": "Suicide or Murder?",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264554.jpg"
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "aired_on": "2023-12-09",
+        "title": "Honey",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264557.jpg"
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "aired_on": "2023-12-16",
+        "title": "Reducing Two to One",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264559.jpg"
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "aired_on": "2023-12-23",
+        "title": "The Eunuch and the Courtesan",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/565/1412896.jpg"
+      },
+      {
+        "season": 1,
+        "number": 13,
+        "aired_on": "2024-01-06",
+        "title": "Serving in the Outer Court",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/565/1414133.jpg"
+      },
+      {
+        "season": 1,
+        "number": 14,
+        "aired_on": "2024-01-13",
+        "title": "The New Pure Consort",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264567.jpg"
+      },
+      {
+        "season": 1,
+        "number": 15,
+        "aired_on": "2024-01-20",
+        "title": "Raw Fish",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/567/1419844.jpg"
+      },
+      {
+        "season": 1,
+        "number": 16,
+        "aired_on": "2024-01-27",
+        "title": "Lead",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264571.jpg"
+      },
+      {
+        "season": 1,
+        "number": 17,
+        "aired_on": "2024-02-03",
+        "title": "A Jaunt Around Town",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264575.jpg"
+      },
+      {
+        "season": 1,
+        "number": 18,
+        "aired_on": "2024-02-10",
+        "title": "Lakan",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264578.jpg"
+      },
+      {
+        "season": 1,
+        "number": 19,
+        "aired_on": "2024-02-17",
+        "title": "Chance or Something More",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264581.jpg"
+      },
+      {
+        "season": 1,
+        "number": 20,
+        "aired_on": "2024-02-24",
+        "title": "Thornapple",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264171.jpg"
+      },
+      {
+        "season": 1,
+        "number": 21,
+        "aired_on": "2024-03-02",
+        "title": "How to Buy Out a Contract",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/506/1267425.jpg"
+      },
+      {
+        "season": 1,
+        "number": 22,
+        "aired_on": "2024-03-09",
+        "title": "Blue Roses",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/507/1269742.jpg"
+      },
+      {
+        "season": 1,
+        "number": 23,
+        "aired_on": "2024-03-16",
+        "title": "Balsam and Woodsorrel",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/508/1272458.jpg"
+      },
+      {
+        "season": 1,
+        "number": 24,
+        "aired_on": "2024-03-23",
+        "title": "Jinshi and Maomao",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/570/1425145.jpg"
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "aired_on": "2025-01-10",
+        "title": "Maomao and Maomao",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/551/1378458.jpg"
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "aired_on": "2025-01-17",
+        "title": "Caravan",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/552/1381434.jpg"
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "aired_on": "2025-01-24",
+        "title": "Corpse Fungus",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/553/1383416.jpg"
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "aired_on": "2025-01-31",
+        "title": "Mirror",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/554/1385553.jpg"
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "aired_on": "2025-02-07",
+        "title": "Moon Fairy",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/555/1387614.jpg"
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "aired_on": "2025-02-14",
+        "title": "The Crystal Pavilion, for the Third Time",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/572/1431411.jpg"
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "aired_on": "2025-02-21",
+        "title": "The Shrine of Choosing",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/556/1392480.jpg"
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "aired_on": "2025-02-28",
+        "title": "The Empress Dowager",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/557/1394734.jpg"
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "aired_on": "2025-03-07",
+        "title": "The Late Emperor",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/558/1397062.jpg"
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "aired_on": "2025-03-14",
+        "title": "A Ghost Story",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/559/1399087.jpg"
+      },
+      {
+        "season": 2,
+        "number": 11,
+        "aired_on": "2025-03-21",
+        "title": "The Hunt",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/574/1436983.jpg"
+      },
+      {
+        "season": 2,
+        "number": 12,
+        "aired_on": "2025-03-28",
+        "title": "Ka Zuigetsu",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/574/1436989.jpg"
+      },
+      {
+        "season": 2,
+        "number": 13,
+        "aired_on": "2025-04-04",
+        "title": "The Baths",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/562/1406006.jpg"
+      },
+      {
+        "season": 2,
+        "number": 14,
+        "aired_on": "2025-04-11",
+        "title": "The Dancing Ghost",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/563/1408688.jpg"
+      },
+      {
+        "season": 2,
+        "number": 15,
+        "aired_on": "2025-04-18",
+        "title": "Ice",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/564/1411323.jpg"
+      },
+      {
+        "season": 2,
+        "number": 16,
+        "aired_on": "2025-04-25",
+        "title": "Festering Resentment",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/574/1437480.jpg"
+      },
+      {
+        "season": 2,
+        "number": 17,
+        "aired_on": "2025-05-02",
+        "title": "The Fox Village",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/575/1437542.jpg"
+      },
+      {
+        "season": 2,
+        "number": 18,
+        "aired_on": "2025-05-09",
+        "title": "Lantern Plant",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/575/1437547.jpg"
+      },
+      {
+        "season": 2,
+        "number": 19,
+        "aired_on": "2025-05-23",
+        "title": "Festival",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/575/1437593.jpg"
+      },
+      {
+        "season": 2,
+        "number": 20,
+        "aired_on": "2025-05-30",
+        "title": "The Stronghold",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/571/1428102.jpg"
+      },
+      {
+        "season": 2,
+        "number": 21,
+        "aired_on": "2025-06-06",
+        "title": "Taibon",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/575/1437626.jpg"
+      },
+      {
+        "season": 2,
+        "number": 22,
+        "aired_on": "2025-06-13",
+        "title": "Royal Guard",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/575/1437655.jpg"
+      },
+      {
+        "season": 2,
+        "number": 23,
+        "aired_on": "2025-06-27",
+        "title": "The Shi Clan",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/576/1440431.jpg"
+      },
+      {
+        "season": 2,
+        "number": 24,
+        "aired_on": "2025-07-04",
+        "title": "The Beginning",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/577/1442776.jpg"
+      },
+      {
+        "season": 3,
+        "number": 1,
+        "aired_on": "2026-10-02",
+        "title": "Locusts",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/643/1609989.jpg"
+      },
+      {
+        "season": 3,
+        "number": 2,
+        "aired_on": "2026-10-09",
+        "title": "The Fire-Rat Cloak",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/645/1613886.jpg"
+      },
+      {
+        "season": 3,
+        "number": 3,
+        "aired_on": "2026-10-16",
+        "title": "Let Them Eat Cake",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/646/1615966.jpg"
+      },
+      {
+        "season": 3,
+        "number": 4,
+        "aired_on": "2026-10-23",
+        "title": "The Last Volume",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/647/1618656.jpg"
+      },
+      {
+        "season": 3,
+        "number": 5,
+        "aired_on": "2026-10-30",
+        "title": "The White-Snake Immortal",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/648/1621891.jpg"
+      },
+      {
+        "season": 3,
+        "number": 6,
+        "aired_on": "2026-11-06",
+        "title": "The Paper Village",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/650/1625193.jpg"
+      },
+      {
+        "season": 3,
+        "number": 7,
+        "aired_on": "2026-11-13",
+        "title": "The Bet",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/651/1628317.jpg"
+      },
+      {
+        "season": 3,
+        "number": 8,
+        "aired_on": "2026-11-20",
+        "title": "Hemp and Folk Religion",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/652/1631422.jpg"
+      },
+      {
+        "season": 3,
+        "number": 9,
+        "aired_on": "2026-11-27",
+        "title": "Problems Accumulate",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/653/1634424.jpg"
+      },
+      {
+        "season": 3,
+        "number": 10,
+        "aired_on": "2026-12-04",
+        "title": "The Western Capital",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/655/1638206.jpg"
+      },
+      {
+        "season": 3,
+        "number": 11,
+        "aired_on": "2026-12-11",
+        "title": "The Banquet",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/657/1643414.jpg"
+      },
+      {
+        "season": 3,
+        "number": 12,
+        "aired_on": "2026-12-18",
+        "title": "The Imperial Brother and the Princess of La",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/658/1646458.jpg"
+      },
+      {
+        "season": 3,
+        "number": 13,
+        "aired_on": "2027-04-02",
+        "title": "Episode 13",
+        "thumbnail": null
+      }
+    ],
+    "premiered": "2023-10-21",
+    "status": "Running",
+    "score": 87,
+    "studios": [
+      "OLM",
+      "TOHO animation STUDIO"
+    ],
+    "related": [
+      {
+        "title": "Maomao no Hitorigoto",
+        "kind": "ONA",
+        "year": 2023,
+        "id": 170508
+      },
+      {
+        "title": "Maomao no Hitorigoto 2nd Season",
+        "kind": "ONA",
+        "year": 2025,
+        "id": 186148
+      },
+      {
+        "title": "The Apothecary Diaries: The Late Lady’s Treasure",
+        "kind": "MOVIE",
+        "year": 2026,
+        "id": 200929
+      },
+      {
+        "title": "Maomao no Hitorigoto 3rd Season",
+        "kind": "ONA",
+        "year": 2026,
+        "id": 218532
+      }
+    ],
+    "tvmaze_id": 67017
+  },
+  {
+    "id": 127230,
+    "title": "Chainsaw Man",
+    "poster": "bx127230-DdP4vAdssLoz.png",
+    "banner": null,
+    "genres": [
+      "Action",
+      "Horror"
+    ],
+    "summary": "Crushed by inherited debt, Denji hunts devils with his companion Pochita. A betrayal transforms the pair into Chainsaw Man, and a job in Public Safety offers Denji a chance at the ordinary comforts he has always wanted.",
+    "trend_rank": 3,
+    "published": true,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "aired_on": "2022-10-11",
+        "title": "Dog & Chainsaw",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/647/1618246.jpg"
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "aired_on": "2022-10-18",
+        "title": "Arrival in Tokyo",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/647/1618247.jpg"
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "aired_on": "2022-10-25",
+        "title": "Meowy's Whereabouts",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/647/1618248.jpg"
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "aired_on": "2022-11-01",
+        "title": "Rescue",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/647/1618249.jpg"
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "aired_on": "2022-11-08",
+        "title": "Gun Devil",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/647/1618250.jpg"
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "aired_on": "2022-11-15",
+        "title": "Kill Denji",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/647/1618251.jpg"
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "aired_on": "2022-11-22",
+        "title": "The Taste of a Kiss",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/647/1618252.jpg"
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "aired_on": "2022-11-29",
+        "title": "Gunfire",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/647/1618253.jpg"
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "aired_on": "2022-12-06",
+        "title": "From Kyoto",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/647/1618254.jpg"
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "aired_on": "2022-12-13",
+        "title": "Bruised & Battered",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/647/1618255.jpg"
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "aired_on": "2022-12-20",
+        "title": "Mission Start",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/647/1618256.jpg"
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "aired_on": "2022-12-27",
+        "title": "Katana vs. Chainsaw",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/647/1618257.jpg"
+      }
+    ],
+    "premiered": "2022-10-11",
+    "status": "Running",
+    "score": 83,
+    "studios": [
+      "MAPPA"
+    ],
+    "related": [
+      {
+        "title": "Chainsaw Man – The Movie: Reze Arc",
+        "kind": "MOVIE",
+        "year": 2025,
+        "id": 171627
+      }
+    ],
+    "tvmaze_id": 63451
+  },
+  {
+    "id": 113415,
+    "title": "Jujutsu Kaisen",
+    "poster": "bx113415-LHBAeoZDIsnF.jpg",
+    "banner": null,
+    "genres": [
+      "Action",
+      "Supernatural"
+    ],
+    "summary": "To save his classmates, Yuji Itadori swallows a cursed relic and becomes the host of Sukuna. At Tokyo Jujutsu High, he learns to confront curses while searching for the remaining fragments of the creature inside him.",
+    "trend_rank": 4,
+    "published": true,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "aired_on": "2020-10-02",
+        "title": "Ryomen Sukuna",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/542/1355130.jpg"
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "aired_on": "2020-10-09",
+        "title": "For Myself",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/542/1355135.jpg"
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "aired_on": "2020-10-16",
+        "title": "Girl of Steel",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/288/721556.jpg"
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "aired_on": "2020-10-23",
+        "title": "Curse Womb Must Die",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/288/721557.jpg"
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "aired_on": "2020-10-30",
+        "title": "Curse Womb Must Die -II-",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/542/1356097.jpg"
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "aired_on": "2020-11-06",
+        "title": "After Rain",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/542/1356106.jpg"
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "aired_on": "2020-11-13",
+        "title": "Assault",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/542/1356167.jpg"
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "aired_on": "2020-11-20",
+        "title": "Boredom",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/542/1356172.jpg"
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "aired_on": "2020-11-27",
+        "title": "Small Fry and Reverse Retribution",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/542/1356191.jpg"
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "aired_on": "2020-12-04",
+        "title": "Idle Transfiguration",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/288/721563.jpg"
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "aired_on": "2020-12-11",
+        "title": "Narrow-minded",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/288/721564.jpg"
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "aired_on": "2020-12-18",
+        "title": "To You, Someday",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/542/1356699.jpg"
+      },
+      {
+        "season": 1,
+        "number": 13,
+        "aired_on": "2020-12-25",
+        "title": "Tomorrow",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/290/727177.jpg"
+      },
+      {
+        "season": 1,
+        "number": 14,
+        "aired_on": "2021-01-15",
+        "title": "Kyoto Sister School Exchange Event - Group Battle 0 -",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/542/1357205.jpg"
+      },
+      {
+        "season": 1,
+        "number": 15,
+        "aired_on": "2021-01-22",
+        "title": "Kyoto Sister School Exchange Event - Group Battle 1 -",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/542/1357208.jpg"
+      },
+      {
+        "season": 1,
+        "number": 16,
+        "aired_on": "2021-01-29",
+        "title": "Kyoto Sister School Exchange Event - Group Battle 2 -",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/318/797099.jpg"
+      },
+      {
+        "season": 1,
+        "number": 17,
+        "aired_on": "2021-02-05",
+        "title": "Kyoto Sister School Exchange Event - Group Battle 3 -",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/318/797101.jpg"
+      },
+      {
+        "season": 1,
+        "number": 18,
+        "aired_on": "2021-02-12",
+        "title": "Sage",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/318/797103.jpg"
+      },
+      {
+        "season": 1,
+        "number": 19,
+        "aired_on": "2021-02-19",
+        "title": "Black Flash",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/318/797115.jpg"
+      },
+      {
+        "season": 1,
+        "number": 20,
+        "aired_on": "2021-02-26",
+        "title": "Nonstandard",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/318/797116.jpg"
+      },
+      {
+        "season": 1,
+        "number": 21,
+        "aired_on": "2021-03-05",
+        "title": "Jujutsu Koshien",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/318/797117.jpg"
+      },
+      {
+        "season": 1,
+        "number": 22,
+        "aired_on": "2021-03-12",
+        "title": "The Origin of Blind Obedience",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/318/797118.jpg"
+      },
+      {
+        "season": 1,
+        "number": 23,
+        "aired_on": "2021-03-19",
+        "title": "The Origin of Blind Obedience - 2 -",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/318/797119.jpg"
+      },
+      {
+        "season": 1,
+        "number": 24,
+        "aired_on": "2021-03-26",
+        "title": "Accomplices",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/318/797122.jpg"
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "aired_on": "2023-07-06",
+        "title": "Hidden Inventory",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/559/1398094.jpg"
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "aired_on": "2023-07-13",
+        "title": "Hidden Inventory, Part 2",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/487/1218794.jpg"
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "aired_on": "2023-07-20",
+        "title": "Hidden Inventory, Part 3",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/571/1429410.jpg"
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "aired_on": "2023-07-27",
+        "title": "Hidden Inventory, Part 4",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/487/1218796.jpg"
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "aired_on": "2023-08-03",
+        "title": "Premature Death",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/487/1218797.jpg"
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "aired_on": "2023-08-31",
+        "title": "It's Like That",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/487/1218798.jpg"
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "aired_on": "2023-09-07",
+        "title": "Evening Festival",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/487/1218799.jpg"
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "aired_on": "2023-09-14",
+        "title": "The Shibuya Incident",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/487/1218800.jpg"
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "aired_on": "2023-09-21",
+        "title": "The Shibuya Incident - Gate Open",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/487/1218801.jpg"
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "aired_on": "2023-09-28",
+        "title": "Pandemonium",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/487/1218802.jpg"
+      },
+      {
+        "season": 2,
+        "number": 11,
+        "aired_on": "2023-10-05",
+        "title": "Summon",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/487/1218803.jpg"
+      },
+      {
+        "season": 2,
+        "number": 12,
+        "aired_on": "2023-10-12",
+        "title": "Dull Knife",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/487/1218804.jpg"
+      },
+      {
+        "season": 2,
+        "number": 13,
+        "aired_on": "2023-10-19",
+        "title": "Red Scale",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/487/1218805.jpg"
+      },
+      {
+        "season": 2,
+        "number": 14,
+        "aired_on": "2023-10-26",
+        "title": "Fluctuations",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/601/1504298.jpg"
+      },
+      {
+        "season": 2,
+        "number": 15,
+        "aired_on": "2023-11-02",
+        "title": "Fluctuations II",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/487/1218807.jpg"
+      },
+      {
+        "season": 2,
+        "number": 16,
+        "aired_on": "2023-11-09",
+        "title": "Thunderclap",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/487/1218808.jpg"
+      },
+      {
+        "season": 2,
+        "number": 17,
+        "aired_on": "2023-11-16",
+        "title": "Thunderclap II",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/487/1218809.jpg"
+      },
+      {
+        "season": 2,
+        "number": 18,
+        "aired_on": "2023-11-23",
+        "title": "Right and Wrong",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/497/1242986.jpg"
+      },
+      {
+        "season": 2,
+        "number": 19,
+        "aired_on": "2023-11-30",
+        "title": "Right and Wrong II",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/497/1242987.jpg"
+      },
+      {
+        "season": 2,
+        "number": 20,
+        "aired_on": "2023-12-07",
+        "title": "Right and Wrong III",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/601/1504757.jpg"
+      },
+      {
+        "season": 2,
+        "number": 21,
+        "aired_on": "2023-12-14",
+        "title": "Transformation",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/601/1504763.jpg"
+      },
+      {
+        "season": 2,
+        "number": 22,
+        "aired_on": "2023-12-21",
+        "title": "Transformation II",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/497/1242990.jpg"
+      },
+      {
+        "season": 2,
+        "number": 23,
+        "aired_on": "2023-12-28",
+        "title": "The Shibuya Incident - Gate Closed",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/497/1242991.jpg"
+      },
+      {
+        "season": 3,
+        "number": 1,
+        "aired_on": "2026-01-08",
+        "title": "Execution",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/607/1518360.jpg"
+      },
+      {
+        "season": 3,
+        "number": 2,
+        "aired_on": "2026-01-08",
+        "title": "One More Time",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/607/1518361.jpg"
+      },
+      {
+        "season": 3,
+        "number": 3,
+        "aired_on": "2026-01-15",
+        "title": "About the Culling Game",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/608/1521794.jpg"
+      },
+      {
+        "season": 3,
+        "number": 4,
+        "aired_on": "2026-01-22",
+        "title": "Perfect Preparation",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/609/1524955.jpg"
+      },
+      {
+        "season": 3,
+        "number": 5,
+        "aired_on": "2026-01-29",
+        "title": "Passion",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/611/1527643.jpg"
+      },
+      {
+        "season": 3,
+        "number": 6,
+        "aired_on": "2026-02-05",
+        "title": "Cog",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/612/1530732.jpg"
+      },
+      {
+        "season": 3,
+        "number": 7,
+        "aired_on": "2026-02-12",
+        "title": "Tokyo Colony No. 1",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/613/1533682.jpg"
+      },
+      {
+        "season": 3,
+        "number": 8,
+        "aired_on": "2026-02-26",
+        "title": "Tokyo Colony No. 1, Part 2",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/615/1539040.jpg"
+      },
+      {
+        "season": 3,
+        "number": 9,
+        "aired_on": "2026-03-05",
+        "title": "Tokyo Colony No. 1, Part 3",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/616/1541328.jpg"
+      },
+      {
+        "season": 3,
+        "number": 10,
+        "aired_on": "2026-03-12",
+        "title": "Tokyo Colony No. 1, Part 4",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/617/1543860.jpg"
+      },
+      {
+        "season": 3,
+        "number": 11,
+        "aired_on": "2026-03-19",
+        "title": "Tokyo Colony No. 1, Part 5",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/618/1546416.jpg"
+      },
+      {
+        "season": 3,
+        "number": 12,
+        "aired_on": "2026-03-26",
+        "title": "Sendai Colony",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/619/1548712.jpg"
+      }
+    ],
+    "premiered": "2020-10-02",
+    "status": "To Be Determined",
+    "score": 83,
+    "studios": [
+      "MAPPA"
+    ],
+    "related": [
+      {
+        "title": "JUJUTSU KAISEN 0",
+        "kind": "MOVIE",
+        "year": 2021,
+        "id": 131573
+      },
+      {
+        "title": "JUJUTSU KAISEN: Hidden Inventory / Premature Death – The Movie",
+        "kind": "MOVIE",
+        "year": 2025,
+        "id": 192809
+      },
+      {
+        "title": "Juju Sanpo: Gekijouban",
+        "kind": "SPECIAL",
+        "year": 2025,
+        "id": 192810
+      },
+      {
+        "title": "JUJUTSU KAISEN: Execution -Shibuya Incident x The Culling Game Begins-",
+        "kind": "MOVIE",
+        "year": 2025,
+        "id": 204066
+      }
+    ],
+    "tvmaze_id": 48450
+  },
+  {
+    "id": 154587,
+    "title": "Frieren: Beyond Journey’s End",
+    "poster": "bx154587-qQTzQnEJJ3oB.jpg",
+    "banner": "frieren.jpg",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "summary": "Decades after her party defeated the Demon King, Frieren returns to see her old friends and finds that a lifetime has passed for them. With an apprentice at her side, she retraces their route north to understand what those years meant.",
+    "trend_rank": 5,
+    "published": true,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "aired_on": "2023-09-29",
+        "title": "The Journey's End",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/616/1541670.jpg"
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "aired_on": "2023-09-29",
+        "title": "It Didn't Have to Be Magic...",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/616/1541671.jpg"
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "aired_on": "2023-09-29",
+        "title": "Killing Magic",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264165.jpg"
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "aired_on": "2023-09-29",
+        "title": "The Land Where Souls Rest",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264166.jpg"
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "aired_on": "2023-10-06",
+        "title": "Phantoms of the Dead",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264167.jpg"
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "aired_on": "2023-10-13",
+        "title": "The Hero of the Village",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264168.jpg"
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "aired_on": "2023-10-20",
+        "title": "Like a Fairy Tale",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264169.jpg"
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "aired_on": "2023-10-27",
+        "title": "Frieren the Slayer",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264170.jpg"
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "aired_on": "2023-11-03",
+        "title": "Aura the Guillotine",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264174.jpg"
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "aired_on": "2023-11-10",
+        "title": "A Powerful Mage",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264175.jpg"
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "aired_on": "2023-11-17",
+        "title": "Winter in the Northern Lands",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264176.jpg"
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "aired_on": "2023-11-24",
+        "title": "A Real Hero",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264251.jpg"
+      },
+      {
+        "season": 1,
+        "number": 13,
+        "aired_on": "2023-12-01",
+        "title": "Aversion to One's Own Kind",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264252.jpg"
+      },
+      {
+        "season": 1,
+        "number": 14,
+        "aired_on": "2023-12-08",
+        "title": "Privilege of the Young",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264253.jpg"
+      },
+      {
+        "season": 1,
+        "number": 15,
+        "aired_on": "2023-12-15",
+        "title": "Smells Like Trouble",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264254.jpg"
+      },
+      {
+        "season": 1,
+        "number": 16,
+        "aired_on": "2023-12-22",
+        "title": "Long-Lived Friends",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264255.jpg"
+      },
+      {
+        "season": 1,
+        "number": 17,
+        "aired_on": "2024-01-05",
+        "title": "Take Care",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264172.jpg"
+      },
+      {
+        "season": 1,
+        "number": 18,
+        "aired_on": "2024-01-12",
+        "title": "First-Class Mage Exam",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264256.jpg"
+      },
+      {
+        "season": 1,
+        "number": 19,
+        "aired_on": "2024-01-19",
+        "title": "Well-Laid Plans",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264257.jpg"
+      },
+      {
+        "season": 1,
+        "number": 20,
+        "aired_on": "2024-01-26",
+        "title": "Necessary Killing",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264258.jpg"
+      },
+      {
+        "season": 1,
+        "number": 21,
+        "aired_on": "2024-02-02",
+        "title": "The World of Magic",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264259.jpg"
+      },
+      {
+        "season": 1,
+        "number": 22,
+        "aired_on": "2024-02-09",
+        "title": "Future Enemies",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264260.jpg"
+      },
+      {
+        "season": 1,
+        "number": 23,
+        "aired_on": "2024-02-16",
+        "title": "Conquering the Labyrinth",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264173.jpg"
+      },
+      {
+        "season": 1,
+        "number": 24,
+        "aired_on": "2024-02-23",
+        "title": "Perfect Replicas",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264261.jpg"
+      },
+      {
+        "season": 1,
+        "number": 25,
+        "aired_on": "2024-03-01",
+        "title": "A Fatal Vulnerability",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/506/1266902.jpg"
+      },
+      {
+        "season": 1,
+        "number": 26,
+        "aired_on": "2024-03-08",
+        "title": "The Height of Magic",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/507/1269164.jpg"
+      },
+      {
+        "season": 1,
+        "number": 27,
+        "aired_on": "2024-03-15",
+        "title": "An Era of Humans",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/508/1271992.jpg"
+      },
+      {
+        "season": 1,
+        "number": 28,
+        "aired_on": "2024-03-22",
+        "title": "It Would Be Embarrassing When We Met Again",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/509/1274670.jpg"
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "aired_on": "2026-01-16",
+        "title": "Shall We Go, Then?",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/608/1522172.jpg"
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "aired_on": "2026-01-23",
+        "title": "The Hero of the South",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1525285.jpg"
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "aired_on": "2026-01-30",
+        "title": "Somewhere She'd Like",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/611/1528197.jpg"
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "aired_on": "2026-02-06",
+        "title": "Other People's Homes",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/612/1531150.jpg"
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "aired_on": "2026-02-13",
+        "title": "Logistics in the Northern Plateau",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/613/1533884.jpg"
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "aired_on": "2026-02-27",
+        "title": "A Demon-Slaying Request",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/615/1539328.jpg"
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "aired_on": "2026-03-06",
+        "title": "The Divine Revolte",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/616/1541669.jpg"
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "aired_on": "2026-03-13",
+        "title": "A Magnificent End",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/617/1544239.jpg"
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "aired_on": "2026-03-20",
+        "title": "Himmel's Memoirs",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/618/1547360.jpg"
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "aired_on": "2026-03-27",
+        "title": "A Beautiful Sight",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/619/1548917.jpg"
+      }
+    ],
+    "premiered": "2023-09-29",
+    "status": "To Be Determined",
+    "score": 90,
+    "studios": [
+      "MADHOUSE"
+    ],
+    "related": [
+      {
+        "title": "Sousou no Frieren: ●● no Mahou",
+        "kind": "ONA",
+        "year": 2023,
+        "id": 170068
+      },
+      {
+        "title": "Sousou no Frieren: ●● no Mahou Part 2",
+        "kind": "ONA",
+        "year": 2025,
+        "id": 189513
+      },
+      {
+        "title": "Sousou no Frieren: ●● no Mahou Part 3",
+        "kind": "ONA",
+        "year": 2026,
+        "id": 206425
+      }
+    ],
+    "tvmaze_id": 69956
+  },
+  {
+    "id": 140960,
+    "title": "Spy × Family",
+    "poster": "bx140960-Kb6R5nYQfjmP.jpg",
+    "banner": null,
+    "genres": [
+      "Comedy",
+      "Action"
+    ],
+    "summary": "A spy needs a family to get close to a political target. He adopts Anya and enters a marriage of convenience with Yor, unaware that his daughter reads minds and his wife works as an assassin.",
+    "trend_rank": 6,
+    "published": true,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "aired_on": "2022-04-09",
+        "title": "Operation Strix",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/530/1326870.jpg"
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "aired_on": "2022-04-16",
+        "title": "Secure a Wife",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/533/1333693.jpg"
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "aired_on": "2022-04-23",
+        "title": "Prepare for the Interview",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/533/1333714.jpg"
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "aired_on": "2022-04-30",
+        "title": "The Prestigious School's Interview",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/533/1333717.jpg"
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "aired_on": "2022-05-07",
+        "title": "Will They Pass Or Fail?",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/538/1345998.jpg"
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "aired_on": "2022-05-14",
+        "title": "The Friendship Scheme",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1354128.jpg"
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "aired_on": "2022-05-21",
+        "title": "The Target's Second Son",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1354132.jpg"
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "aired_on": "2022-05-28",
+        "title": "The Counter-Secret Police Cover Operation",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1354139.jpg"
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "aired_on": "2022-06-04",
+        "title": "Show Off How In Love You Are",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1354151.jpg"
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "aired_on": "2022-06-11",
+        "title": "The Great Dodgeball Plan",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1354221.jpg"
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "aired_on": "2022-06-18",
+        "title": "Stella",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1354226.jpg"
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "aired_on": "2022-06-25",
+        "title": "Penguin Park",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1354228.jpg"
+      },
+      {
+        "season": 1,
+        "number": 13,
+        "aired_on": "2022-10-01",
+        "title": "Project Apple",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1354549.jpg"
+      },
+      {
+        "season": 1,
+        "number": 14,
+        "aired_on": "2022-10-08",
+        "title": "Disarm the Time Bomb",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1354574.jpg"
+      },
+      {
+        "season": 1,
+        "number": 15,
+        "aired_on": "2022-10-15",
+        "title": "A New Family Member",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1354589.jpg"
+      },
+      {
+        "season": 1,
+        "number": 16,
+        "aired_on": "2022-10-22",
+        "title": "Yor's Kitchen / The Informant's Great Romance Plan",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/545/1362970.jpg"
+      },
+      {
+        "season": 1,
+        "number": 17,
+        "aired_on": "2022-10-29",
+        "title": "Carry Out the Griffin Plan / Fullmetal Lady / Omelet Rice♡",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/545/1364157.jpg"
+      },
+      {
+        "season": 1,
+        "number": 18,
+        "aired_on": "2022-11-05",
+        "title": "Uncle the Private Tutor / Daybreak",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/548/1371296.jpg"
+      },
+      {
+        "season": 1,
+        "number": 19,
+        "aired_on": "2022-11-12",
+        "title": "A Revenge Plot Against Desmond / Mama Becomes the Wind",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/430/1076945.jpg"
+      },
+      {
+        "season": 1,
+        "number": 20,
+        "aired_on": "2022-11-19",
+        "title": "Investigate the General Hospital / Decipher the Perplexing Code",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/431/1078509.jpg"
+      },
+      {
+        "season": 1,
+        "number": 21,
+        "aired_on": "2022-11-26",
+        "title": "Nightfall / First Fit of Jealousy",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/432/1080379.jpg"
+      },
+      {
+        "season": 1,
+        "number": 22,
+        "aired_on": "2022-12-03",
+        "title": "The Underground Tennis Tournament: The Campbelldon",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/433/1082526.jpg"
+      },
+      {
+        "season": 1,
+        "number": 23,
+        "aired_on": "2022-12-10",
+        "title": "The Unwavering Path",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/434/1085467.jpg"
+      },
+      {
+        "season": 1,
+        "number": 24,
+        "aired_on": "2022-12-17",
+        "title": "The Role of a Mother and Wife / Shopping With Friends",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/435/1089388.jpg"
+      },
+      {
+        "season": 1,
+        "number": 25,
+        "aired_on": "2022-12-24",
+        "title": "First Contact",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/551/1378590.jpg"
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "aired_on": "2023-10-07",
+        "title": "Follow Papa and Mama",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/553/1382500.jpg"
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "aired_on": "2023-10-14",
+        "title": "Bond's Strategy to Stay Alive / Damian's Field Research Trip",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/553/1382969.jpg"
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "aired_on": "2023-10-21",
+        "title": "Mission and Family / The Elegant Bondman / The Heart of a Child/Waking Up",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/553/1383356.jpg"
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "aired_on": "2023-10-28",
+        "title": "The Pastry of Knowledge / The Informant's Great Romance Plan II",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/553/1383358.jpg"
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "aired_on": "2023-11-04",
+        "title": "Plan to Cross the Border",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/553/1384744.jpg"
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "aired_on": "2023-11-11",
+        "title": "The Fearsome Luxury Cruise Ship",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/556/1390024.jpg"
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "aired_on": "2023-11-18",
+        "title": "Who Is This Mission For?",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/556/1390032.jpg"
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "aired_on": "2023-11-25",
+        "title": "The Symphony Upon the Ship / Sis's Herb Tea",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/556/1390307.jpg"
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "aired_on": "2023-12-02",
+        "title": "The Hand That Connects to the Future",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/557/1393598.jpg"
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "aired_on": "2023-12-09",
+        "title": "Enjoy the Resort to the Fullest / Bragging About Vacation",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/558/1395156.jpg"
+      },
+      {
+        "season": 2,
+        "number": 11,
+        "aired_on": "2023-12-16",
+        "title": "Berlint in Love / Nightfall's Daily Life",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/558/1395166.jpg"
+      },
+      {
+        "season": 2,
+        "number": 12,
+        "aired_on": "2023-12-23",
+        "title": "Part of the Family",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/558/1395485.jpg"
+      },
+      {
+        "season": 3,
+        "number": 1,
+        "aired_on": "2025-10-04",
+        "title": "Berlint Panic | The Informant and Nightfall",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/590/1476997.jpg"
+      },
+      {
+        "season": 3,
+        "number": 2,
+        "aired_on": "2025-10-11",
+        "title": "Avoid Getting Tonitrus Bolts | ■■■■'s Memories I",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/592/1480130.jpg"
+      },
+      {
+        "season": 3,
+        "number": 3,
+        "aired_on": "2025-10-18",
+        "title": "■■■■'s Memories II",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/594/1485136.jpg"
+      },
+      {
+        "season": 3,
+        "number": 4,
+        "aired_on": "2025-10-25",
+        "title": "Behind the Scandal | The Path to an Imperial Scholar",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/594/1486464.jpg"
+      },
+      {
+        "season": 3,
+        "number": 5,
+        "aired_on": "2025-11-01",
+        "title": "The Mommy-Friends Scheme",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/597/1493406.jpg"
+      },
+      {
+        "season": 3,
+        "number": 6,
+        "aired_on": "2025-11-08",
+        "title": "White Jealousy | The Eden College Busjacking Incident",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/597/1492608.jpg"
+      },
+      {
+        "season": 3,
+        "number": 7,
+        "aired_on": "2025-11-15",
+        "title": "The Red Circus",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/598/1495983.jpg"
+      },
+      {
+        "season": 3,
+        "number": 8,
+        "aired_on": "2025-11-22",
+        "title": "Take Down the Busjacker",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/599/1499225.jpg"
+      },
+      {
+        "season": 3,
+        "number": 9,
+        "aired_on": "2025-11-29",
+        "title": "Anya's Era Has Come",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/600/1502309.jpg"
+      },
+      {
+        "season": 3,
+        "number": 10,
+        "aired_on": "2025-12-06",
+        "title": "Austin's Troubles | A Normal Mixer | Moon Landing",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/602/1505574.jpg"
+      },
+      {
+        "season": 3,
+        "number": 11,
+        "aired_on": "2025-12-13",
+        "title": "Extreme Level 3 Situation",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/603/1508469.jpg"
+      },
+      {
+        "season": 3,
+        "number": 12,
+        "aired_on": "2025-12-20",
+        "title": "Battle to the Death in the Sewers",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/604/1511246.jpg"
+      },
+      {
+        "season": 3,
+        "number": 13,
+        "aired_on": "2025-12-27",
+        "title": "A World Where We Cannot Survive",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/605/1513650.jpg"
+      }
+    ],
+    "premiered": "2022-04-09",
+    "status": "To Be Determined",
+    "score": 82,
+    "studios": [
+      "CloverWorks",
+      "WIT STUDIO"
+    ],
+    "related": [
+      {
+        "title": "SPY x FAMILY CODE: White",
+        "kind": "MOVIE",
+        "year": 2023,
+        "id": 158928
+      }
+    ],
+    "tvmaze_id": 59698
+  },
+  {
+    "id": 151807,
+    "title": "Solo Leveling",
+    "poster": "bx151807-it355ZgzquUd.png",
+    "banner": null,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "summary": "Sung Jinwoo risks his life in low-level dungeons to support his family. After a raid goes terribly wrong, a mysterious system offers him daily quests and a chance to grow stronger in a world where hunter ranks are fixed.",
+    "trend_rank": 7,
+    "published": true,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "aired_on": "2024-01-06",
+        "title": "I'm Used to It",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/498/1247043.jpg"
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "aired_on": "2024-01-13",
+        "title": "If I Had One More Chance",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/554/1385066.jpg"
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "aired_on": "2024-01-20",
+        "title": "It's Like a Game",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264585.jpg"
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "aired_on": "2024-01-27",
+        "title": "I've Gotta Get Stronger",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264586.jpg"
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "aired_on": "2024-02-03",
+        "title": "A Pretty Good Deal",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264587.jpg"
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "aired_on": "2024-02-10",
+        "title": "The Real Hunt Begins",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264588.jpg"
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "aired_on": "2024-02-17",
+        "title": "Let's See How Far I Can Go",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/505/1264589.jpg"
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "aired_on": "2024-03-02",
+        "title": "This Is Frustrating",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/506/1267363.jpg"
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "aired_on": "2024-03-09",
+        "title": "You've Been Hiding Your Skills",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/507/1269744.jpg"
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "aired_on": "2024-03-16",
+        "title": "What Is This, a Picnic?",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/508/1272460.jpg"
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "aired_on": "2024-03-23",
+        "title": "A Knight Who Defends an Empty Throne",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/509/1274917.jpg"
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "aired_on": "2024-03-30",
+        "title": "Arise",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/554/1385112.jpg"
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "aired_on": "2025-01-04",
+        "title": "You aren't E-rank, are You",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/554/1385270.jpg"
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "aired_on": "2025-01-11",
+        "title": "I Suppose You aren't Aware",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/554/1385275.jpg"
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "aired_on": "2025-01-18",
+        "title": "Still a Long Way to Go",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/552/1381725.jpg"
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "aired_on": "2025-01-25",
+        "title": "I Need to Stop Faking",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/553/1383763.jpg"
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "aired_on": "2025-02-01",
+        "title": "This Is What We're Trained to Do",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/554/1385910.jpg"
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "aired_on": "2025-02-08",
+        "title": "Don't Look Down on My Guys",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/555/1388203.jpg"
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "aired_on": "2025-02-15",
+        "title": "The 10th S-rank Hunter",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/556/1390105.jpg"
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "aired_on": "2025-02-22",
+        "title": "Looking Up Was Tiring Me Out",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/557/1393537.jpg"
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "aired_on": "2025-03-01",
+        "title": "It Was All Worth It",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/558/1395344.jpg"
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "aired_on": "2025-03-08",
+        "title": "We Need a Hero",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/559/1397756.jpg"
+      },
+      {
+        "season": 2,
+        "number": 11,
+        "aired_on": "2025-03-15",
+        "title": "It's Going to Get Even More Intense",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/559/1399352.jpg"
+      },
+      {
+        "season": 2,
+        "number": 12,
+        "aired_on": "2025-03-22",
+        "title": "Are You the King of Humans",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/560/1401477.jpg"
+      },
+      {
+        "season": 2,
+        "number": 13,
+        "aired_on": "2025-03-29",
+        "title": "On to the Next Target",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/561/1403841.jpg"
+      }
+    ],
+    "premiered": "2024-01-06",
+    "status": "To Be Determined",
+    "score": 80,
+    "studios": [
+      "A-1 Pictures"
+    ],
+    "related": [
+      {
+        "title": "Solo Leveling -ReAwakening-",
+        "kind": "MOVIE",
+        "year": 2024,
+        "id": 184694
+      }
+    ],
+    "tvmaze_id": 64632
+  },
+  {
+    "id": 101922,
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "poster": "bx101922-WBsBl0ClmgYL.jpg",
+    "banner": null,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "summary": "Tanjiro returns home to find his family slaughtered and his sister Nezuko transformed into a demon. He trains with a retired swordsman and joins the Demon Slayer Corps in search of a cure.",
+    "trend_rank": 8,
+    "published": true,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "aired_on": "2019-04-06",
+        "title": "Cruelty",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/538/1347450.jpg"
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "aired_on": "2019-04-13",
+        "title": "Trainer Sakonji Urokodaki",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/538/1347464.jpg"
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "aired_on": "2019-04-20",
+        "title": "Sabito and Makomo",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1347582.jpg"
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "aired_on": "2019-04-27",
+        "title": "Final Selection",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1347610.jpg"
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "aired_on": "2019-05-04",
+        "title": "My Own Steel",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1347622.jpg"
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "aired_on": "2019-05-11",
+        "title": "Swordsman Accompanying a Demon",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1347632.jpg"
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "aired_on": "2019-05-18",
+        "title": "Muzan Kibutsuji",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1347639.jpg"
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "aired_on": "2019-05-25",
+        "title": "The Smell of Enchanting Blood",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1347648.jpg"
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "aired_on": "2019-06-01",
+        "title": "Temari Demon and Arrow Demon",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1347656.jpg"
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "aired_on": "2019-06-08",
+        "title": "Together Forever",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/201/503868.jpg"
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "aired_on": "2019-06-15",
+        "title": "Tsuzumi Mansion",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/202/505551.jpg"
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "aired_on": "2019-06-22",
+        "title": "The Boar Bares Its Fangs, Zenitsu Sleeps",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1347805.jpg"
+      },
+      {
+        "season": 1,
+        "number": 13,
+        "aired_on": "2019-06-29",
+        "title": "Something More Important Than Life",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1347813.jpg"
+      },
+      {
+        "season": 1,
+        "number": 14,
+        "aired_on": "2019-07-06",
+        "title": "The House With the Wisteria Family Crest",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1348225.jpg"
+      },
+      {
+        "season": 1,
+        "number": 15,
+        "aired_on": "2019-07-13",
+        "title": "Mount Natagumo",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1348232.jpg"
+      },
+      {
+        "season": 1,
+        "number": 16,
+        "aired_on": "2019-07-20",
+        "title": "Letting Someone Else Go First",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1348279.jpg"
+      },
+      {
+        "season": 1,
+        "number": 17,
+        "aired_on": "2019-07-27",
+        "title": "You Must Master a Single Thing",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1348286.jpg"
+      },
+      {
+        "season": 1,
+        "number": 18,
+        "aired_on": "2019-08-03",
+        "title": "A Forged Bond",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1348308.jpg"
+      },
+      {
+        "season": 1,
+        "number": 19,
+        "aired_on": "2019-08-10",
+        "title": "The Fire God",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1348315.jpg"
+      },
+      {
+        "season": 1,
+        "number": 20,
+        "aired_on": "2019-08-17",
+        "title": "Pretend Family",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/208/521134.jpg"
+      },
+      {
+        "season": 1,
+        "number": 21,
+        "aired_on": "2019-08-24",
+        "title": "Against Corps Rules",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1348503.jpg"
+      },
+      {
+        "season": 1,
+        "number": 22,
+        "aired_on": "2019-08-31",
+        "title": "Master of the Mansion",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1348505.jpg"
+      },
+      {
+        "season": 1,
+        "number": 23,
+        "aired_on": "2019-09-07",
+        "title": "Hashira Meeting",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/210/526344.jpg"
+      },
+      {
+        "season": 1,
+        "number": 24,
+        "aired_on": "2019-09-14",
+        "title": "Rehabilitation Training",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1348596.jpg"
+      },
+      {
+        "season": 1,
+        "number": 25,
+        "aired_on": "2019-09-21",
+        "title": "Tsuguko, Kanao Tsuyuri",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1348615.jpg"
+      },
+      {
+        "season": 1,
+        "number": 26,
+        "aired_on": "2019-09-28",
+        "title": "New Mission",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/213/533047.jpg"
+      },
+      {
+        "season": 2,
+        "number": 1,
+        "aired_on": "2021-10-10",
+        "title": "Flame Hashira Kyojuro Rengoku",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1348732.jpg"
+      },
+      {
+        "season": 2,
+        "number": 2,
+        "aired_on": "2021-10-17",
+        "title": "Deep Sleep",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1348755.jpg"
+      },
+      {
+        "season": 2,
+        "number": 3,
+        "aired_on": "2021-10-24",
+        "title": "Should Have Been",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1348765.jpg"
+      },
+      {
+        "season": 2,
+        "number": 4,
+        "aired_on": "2021-11-07",
+        "title": "Insult",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1348772.jpg"
+      },
+      {
+        "season": 2,
+        "number": 5,
+        "aired_on": "2021-11-14",
+        "title": "Move Forward!",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/375/939775.jpg"
+      },
+      {
+        "season": 2,
+        "number": 6,
+        "aired_on": "2021-11-21",
+        "title": "Akaza",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1348789.jpg"
+      },
+      {
+        "season": 2,
+        "number": 7,
+        "aired_on": "2021-11-28",
+        "title": "Set Your Heart Ablaze",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1348793.jpg"
+      },
+      {
+        "season": 2,
+        "number": 8,
+        "aired_on": "2021-12-05",
+        "title": "Sound Hashira Tengen Uzui",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/381/952770.jpg"
+      },
+      {
+        "season": 2,
+        "number": 9,
+        "aired_on": "2021-12-12",
+        "title": "Infiltrating the Entertainment District",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349079.jpg"
+      },
+      {
+        "season": 2,
+        "number": 10,
+        "aired_on": "2021-12-19",
+        "title": "What Are You?",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349099.jpg"
+      },
+      {
+        "season": 2,
+        "number": 11,
+        "aired_on": "2021-12-26",
+        "title": "Tonight",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349184.jpg"
+      },
+      {
+        "season": 2,
+        "number": 12,
+        "aired_on": "2022-01-02",
+        "title": "Things Are Gonna Get Real Flashy!!",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349199.jpg"
+      },
+      {
+        "season": 2,
+        "number": 13,
+        "aired_on": "2022-01-09",
+        "title": "Layered Memories",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349211.jpg"
+      },
+      {
+        "season": 2,
+        "number": 14,
+        "aired_on": "2022-01-16",
+        "title": "Transformation",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349231.jpg"
+      },
+      {
+        "season": 2,
+        "number": 15,
+        "aired_on": "2022-01-23",
+        "title": "Gathering",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349237.jpg"
+      },
+      {
+        "season": 2,
+        "number": 16,
+        "aired_on": "2022-01-30",
+        "title": "Defeating an Upper Moon Demon",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349255.jpg"
+      },
+      {
+        "season": 2,
+        "number": 17,
+        "aired_on": "2022-02-06",
+        "title": "Never Give Up",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349265.jpg"
+      },
+      {
+        "season": 2,
+        "number": 18,
+        "aired_on": "2022-02-13",
+        "title": "No Matter How Many Lives",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349273.jpg"
+      },
+      {
+        "season": 3,
+        "number": 1,
+        "aired_on": "2023-04-09",
+        "title": "Someone's Dream",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349405.jpg"
+      },
+      {
+        "season": 3,
+        "number": 2,
+        "aired_on": "2023-04-16",
+        "title": "Yoriichi Type Zero",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349416.jpg"
+      },
+      {
+        "season": 3,
+        "number": 3,
+        "aired_on": "2023-04-23",
+        "title": "A Sword from Over 300 Years Ago",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349516.jpg"
+      },
+      {
+        "season": 3,
+        "number": 4,
+        "aired_on": "2023-04-30",
+        "title": "Thank You, Tokito",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349521.jpg"
+      },
+      {
+        "season": 3,
+        "number": 5,
+        "aired_on": "2023-05-07",
+        "title": "Bright Red Sword",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349526.jpg"
+      },
+      {
+        "season": 3,
+        "number": 6,
+        "aired_on": "2023-05-14",
+        "title": "Aren't You Going to Become a Hashira?",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349545.jpg"
+      },
+      {
+        "season": 3,
+        "number": 7,
+        "aired_on": "2023-05-21",
+        "title": "Awful Villain",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/539/1349803.jpg"
+      },
+      {
+        "season": 3,
+        "number": 8,
+        "aired_on": "2023-05-28",
+        "title": "The Mu in Muichiro",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/540/1350072.jpg"
+      },
+      {
+        "season": 3,
+        "number": 9,
+        "aired_on": "2023-06-04",
+        "title": "Mist Hashira Muichiro Tokito",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/540/1350526.jpg"
+      },
+      {
+        "season": 3,
+        "number": 10,
+        "aired_on": "2023-06-11",
+        "title": "Love Hashira Mitsuri Kanroji",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/540/1350529.jpg"
+      },
+      {
+        "season": 3,
+        "number": 11,
+        "aired_on": "2023-06-18",
+        "title": "A Connected Bond: Daybreak and First Light",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/540/1350541.jpg"
+      },
+      {
+        "season": 4,
+        "number": 1,
+        "aired_on": "2024-05-12",
+        "title": "To Defeat Muzan Kibutsuji",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/540/1350898.jpg"
+      },
+      {
+        "season": 4,
+        "number": 2,
+        "aired_on": "2024-05-19",
+        "title": "Water Hashira Giyu Tomioka's Pain",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/522/1307433.jpg"
+      },
+      {
+        "season": 4,
+        "number": 3,
+        "aired_on": "2024-05-26",
+        "title": "Fully Recovered Tanjiro Joins the Hashira Training!!",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1353818.jpg"
+      },
+      {
+        "season": 4,
+        "number": 4,
+        "aired_on": "2024-06-02",
+        "title": "To Bring a Smile to One's Face",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/522/1307431.jpg"
+      },
+      {
+        "season": 4,
+        "number": 5,
+        "aired_on": "2024-06-09",
+        "title": "I Even Ate Demons...",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/522/1307430.jpg"
+      },
+      {
+        "season": 4,
+        "number": 6,
+        "aired_on": "2024-06-16",
+        "title": "The Strongest of the Demon Slayer Corps",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/523/1309662.jpg"
+      },
+      {
+        "season": 4,
+        "number": 7,
+        "aired_on": "2024-06-23",
+        "title": "Stone Hashira Gyomei Himejima",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1353921.jpg"
+      },
+      {
+        "season": 4,
+        "number": 8,
+        "aired_on": "2024-06-30",
+        "title": "The Hashira Unite",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/541/1353946.jpg"
+      }
+    ],
+    "premiered": "2019-04-06",
+    "status": "Ended",
+    "score": 82,
+    "studios": [
+      "ufotable"
+    ],
+    "related": [
+      {
+        "title": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+        "kind": "MOVIE",
+        "year": 2020,
+        "id": 112151
+      },
+      {
+        "title": "Junior High and High School!! Kimetsu Academy Story: Kimetsu no Utage Special Edition",
+        "kind": "SPECIAL",
+        "year": 2020,
+        "id": 154541
+      },
+      {
+        "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+        "kind": "MOVIE",
+        "year": 2025,
+        "id": 178788
+      },
+      {
+        "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle Part 2",
+        "kind": "MOVIE",
+        "year": null,
+        "id": 195200
+      },
+      {
+        "title": "Kimetsu no Yaiba: Mugenjou-hen Movie 3",
+        "kind": "MOVIE",
+        "year": null,
+        "id": 195201
+      }
+    ],
+    "tvmaze_id": 41469
+  },
+  {
+    "id": 153518,
+    "title": "Delicious in Dungeon",
+    "poster": "bx153518-IVXPDY5ph3kO.jpg",
+    "banner": null,
+    "genres": [
+      "Adventure",
+      "Comedy"
+    ],
+    "summary": "After a dragon swallows his sister, Laios needs to return to the depths of the dungeon before time runs out. With no money for supplies, his party relies on a dwarf who knows how to turn monsters into meals.",
+    "trend_rank": 9,
+    "published": true,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "aired_on": "2024-01-04",
+        "title": "Hot Pot/Tart",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/498/1246094.jpg"
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "aired_on": "2024-01-11",
+        "title": "Roast Basilisk/Omelet/Kakiage",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/499/1248901.jpg"
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "aired_on": "2024-01-18",
+        "title": "Living Armor",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/501/1253534.jpg"
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "aired_on": "2024-01-25",
+        "title": "Stewed Cabbage/Orcs",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/501/1253535.jpg"
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "aired_on": "2024-02-01",
+        "title": "Snacks/Sorbet",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/503/1258066.jpg"
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "aired_on": "2024-02-08",
+        "title": "Court Cuisine/Boiled in Salt Water",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/503/1258067.jpg"
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "aired_on": "2024-02-15",
+        "title": "Kelpie/Porridge/Broiled with Sauce",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/506/1266387.jpg"
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "aired_on": "2024-02-22",
+        "title": "Raspberries/Grilled Meat",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/506/1266388.jpg"
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "aired_on": "2024-02-29",
+        "title": "Tentacles/Stew",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/506/1266787.jpg"
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "aired_on": "2024-03-07",
+        "title": "Giant Frogs/Aboveground",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/507/1268929.jpg"
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "aired_on": "2024-03-14",
+        "title": "Red Dragon I",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/510/1275414.jpg"
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "aired_on": "2024-03-21",
+        "title": "Red Dragon II",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/510/1275413.jpg"
+      },
+      {
+        "season": 1,
+        "number": 13,
+        "aired_on": "2024-03-28",
+        "title": "Red Dragon III/Good Medicine",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/514/1286780.jpg"
+      },
+      {
+        "season": 1,
+        "number": 14,
+        "aired_on": "2024-04-04",
+        "title": "Sea Serpent",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/514/1286781.jpg"
+      },
+      {
+        "season": 1,
+        "number": 15,
+        "aired_on": "2024-04-11",
+        "title": "Dryad/Cockatrice",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/514/1286782.jpg"
+      },
+      {
+        "season": 1,
+        "number": 16,
+        "aired_on": "2024-04-18",
+        "title": "Cleaners/Dried with Sweet Sake",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/514/1286783.jpg"
+      },
+      {
+        "season": 1,
+        "number": 17,
+        "aired_on": "2024-04-25",
+        "title": "Harpy/Chimera",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/521/1302681.jpg"
+      },
+      {
+        "season": 1,
+        "number": 18,
+        "aired_on": "2024-05-02",
+        "title": "Shapeshifter",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/521/1302682.jpg"
+      },
+      {
+        "season": 1,
+        "number": 19,
+        "aired_on": "2024-05-09",
+        "title": "Hag/Nightmare",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/521/1302683.jpg"
+      },
+      {
+        "season": 1,
+        "number": 20,
+        "aired_on": "2024-05-16",
+        "title": "Ice Golem/Barometz",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/521/1302684.jpg"
+      },
+      {
+        "season": 1,
+        "number": 21,
+        "aired_on": "2024-05-23",
+        "title": "Egg/The Golden Country",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/521/1302685.jpg"
+      },
+      {
+        "season": 1,
+        "number": 22,
+        "aired_on": "2024-05-30",
+        "title": "Griffin/Familiar",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/521/1304208.jpg"
+      },
+      {
+        "season": 1,
+        "number": 23,
+        "aired_on": "2024-06-06",
+        "title": "Griffin Soup/Dumplings 1",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/522/1306291.jpg"
+      },
+      {
+        "season": 1,
+        "number": 24,
+        "aired_on": "2024-06-13",
+        "title": "Dumplings II/Bacon and Egg",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/523/1308508.jpg"
+      }
+    ],
+    "premiered": "2024-01-04",
+    "status": "To Be Determined",
+    "score": 85,
+    "studios": [
+      "TRIGGER"
+    ],
+    "related": [],
+    "tvmaze_id": 69046
+  },
+  {
+    "id": 99426,
+    "title": "A Place Further Than the Universe",
+    "poster": "bx99426-ti5BL69Ip3kZ.png",
+    "banner": null,
+    "genres": [
+      "Adventure",
+      "Drama"
+    ],
+    "summary": "Mari wants to make a memory that will last beyond high school. When she meets Shirase, who hopes to find her missing mother in Antarctica, the two recruit friends and seek a place on a polar expedition.",
+    "trend_rank": 10,
+    "published": true,
+    "episodes": [
+      {
+        "season": 1,
+        "number": 1,
+        "aired_on": "2018-01-02",
+        "title": "One Million Yen For Youth",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/141/354678.jpg"
+      },
+      {
+        "season": 1,
+        "number": 2,
+        "aired_on": "2018-01-09",
+        "title": "Kabukichou Fremantle",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/141/354705.jpg"
+      },
+      {
+        "season": 1,
+        "number": 3,
+        "aired_on": "2018-01-16",
+        "title": "The Follow Backs Don't Stop!",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/142/356578.jpg"
+      },
+      {
+        "season": 1,
+        "number": 4,
+        "aired_on": "2018-01-23",
+        "title": "Four Caterpillars",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/143/358504.jpg"
+      },
+      {
+        "season": 1,
+        "number": 5,
+        "aired_on": "2018-01-30",
+        "title": "Dear My Friend",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/144/361118.jpg"
+      },
+      {
+        "season": 1,
+        "number": 6,
+        "aired_on": "2018-02-06",
+        "title": "Welcome to the Durian Show",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/145/363310.jpg"
+      },
+      {
+        "season": 1,
+        "number": 7,
+        "aired_on": "2018-02-13",
+        "title": "The Ship That Sees the Universe",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/146/365247.jpg"
+      },
+      {
+        "season": 1,
+        "number": 8,
+        "aired_on": "2018-02-20",
+        "title": "Howling, Maddening, Screaming",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/146/366690.jpg"
+      },
+      {
+        "season": 1,
+        "number": 9,
+        "aired_on": "2018-02-27",
+        "title": "Antarctic Love Story (Blizzard Arc)",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/148/370231.jpg"
+      },
+      {
+        "season": 1,
+        "number": 10,
+        "aired_on": "2018-03-06",
+        "title": "Partial Friendship",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/148/370228.jpg"
+      },
+      {
+        "season": 1,
+        "number": 11,
+        "aired_on": "2018-03-13",
+        "title": "Bash That Drum Can!",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/148/372290.jpg"
+      },
+      {
+        "season": 1,
+        "number": 12,
+        "aired_on": "2018-03-20",
+        "title": "A Place Further Than the Universe",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/149/374638.jpg"
+      },
+      {
+        "season": 1,
+        "number": 13,
+        "aired_on": "2018-03-27",
+        "title": "We'll Go On Another Journey Someday",
+        "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/150/377164.jpg"
+      }
+    ],
+    "premiered": "2018-01-02",
+    "status": "Ended",
+    "score": 84,
+    "studios": [
+      "MADHOUSE"
+    ],
+    "related": [],
+    "tvmaze_id": 33934
+  }
+]

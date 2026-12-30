@@ -1,75 +1,91 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
-void main() {
-  runApp(const MyApp());
+import 'catalog.dart';
+import 'home_page.dart';
+import 'series_page.dart';
+import 'welcome_page.dart';
+
+void main() => runApp(const MyApp());
+
+class MyApp extends StatefulWidget {
+  const MyApp({super.key, this.load = Catalog.load});
+  final Future<Catalog> Function() load;
+
+  @override
+  State<MyApp> createState() => _MyAppState();
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class _MyAppState extends State<MyApp> {
+  Future<Catalog>? catalog;
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
+      title: 'peaknik',
       debugShowCheckedModeBanner: false,
-      home: HomePage(),
-    );
-  }
-}
-
-class HomePage extends StatelessWidget {
-  const HomePage({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: const Color(0xFF111827),
-
-      appBar: AppBar(
-        backgroundColor: Colors.black,
-        title: const Text(
-          'peaknik',
-          style: TextStyle(
-            color: Colors.white,
-            fontSize: 24,
-            fontWeight: FontWeight.bold,
-          ),
-        ),
+      theme: ThemeData.dark().copyWith(
+        scaffoldBackgroundColor: const Color(0xFF100F17),
       ),
-
-      body: Center(
-        child: Container(
-          width: 300,
-          padding: const EdgeInsets.all(20),
-          decoration: BoxDecoration(
-            color: const Color(0xFF1E1E1E),
-            borderRadius: BorderRadius.circular(16),
+      home: const WelcomePage(),
+      onGenerateRoute: (settings) {
+        final path = Uri.parse(settings.name!).pathSegments;
+        return MaterialPageRoute<void>(
+          settings: settings,
+          builder: (context) => StatefulBuilder(
+            builder: (context, refresh) => FutureBuilder<Catalog>(
+              future: catalog ??= widget.load(),
+              builder: (context, state) {
+                if (state.hasError) {
+                  return Scaffold(
+                    appBar: AppBar(),
+                    body: Center(
+                      child: FilledButton(
+                        onPressed: () => refresh(() => catalog = widget.load()),
+                        child: const Text('Couldn’t load catalog. Retry'),
+                      ),
+                    ),
+                  );
+                }
+                final data = state.data;
+                if (data == null) {
+                  return const Scaffold(
+                    body: Center(child: CircularProgressIndicator()),
+                  );
+                }
+                if (data.shows.isEmpty) {
+                  return Scaffold(
+                    appBar: AppBar(),
+                    body: const Center(child: Text('No published anime yet.')),
+                  );
+                }
+                if (path.length == 1 && path.first == 'home') {
+                  return HomePage(catalog: data);
+                }
+                if (path.length >= 2 && path.first == 'home') {
+                  final show = data.shows
+                      .where((s) => s.id.toString() == path[1])
+                      .firstOrNull;
+                  if (show != null) {
+                    if (path.length == 2) return SeriesPage(show: show);
+                    final episode = show.episodes
+                        .where((e) => e.key == path.last)
+                        .firstOrNull;
+                    if (path.length == 3 && episode != null) {
+                      return SeriesPage(show: show, selected: episode);
+                    }
+                  }
+                }
+                return Scaffold(
+                  appBar: AppBar(),
+                  body: const Center(
+                    child: Text('This title or episode is unavailable.'),
+                  ),
+                );
+              },
+            ),
           ),
-          child: const Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                'Boku no',
-                style: TextStyle(
-                  color: Colors.white,
-                  fontSize: 24,
-                  fontWeight: FontWeight.bold,
-                ),
-              ),
-              SizedBox(height: 8),
-              Text(
-                'Adventure • Action',
-                style: TextStyle(color: Colors.grey),
-              ),
-              SizedBox(height: 12),
-              Text(
-                '⭐ 9.2',
-                style: TextStyle(color: Colors.amber),
-              ),
-            ],
-          ),
-        ),
-      ),
+        );
+      },
     );
   }
 }
